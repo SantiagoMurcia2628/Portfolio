@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- RELLENAR AQUÍ: [Título de la pestaña del navegador] -->
+  <title>Dev Portfolio — Nombre Apellido</title>
+
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W+A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Google Fonts — Nunito: redondeada y suave, similar a Open Runde -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVEGACIÓN
+  ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <!-- RELLENAR AQUÍ: [Tus iniciales o logo corto, ej: JD] -->
+      <span>SM</span>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Inicio</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Proyectos</a></li>
+      <li><a href="#cv">CV</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- ============================================================
+         SECCIÓN 1 — HERO / HEADER
+    ============================================================ -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+
+        <!-- Foto de perfil -->
+        <div class="hero-photo-wrapper">
+          <!-- RELLENAR AQUÍ: [Ruta a tu foto, ej: assets/foto.jpg] -->
+          <img
+            src="assets/foto.jpeg"
+            alt="Foto de perfil"
+            class="hero-photo"
+          />
+          <div class="hero-photo-ring"></div>
+        </div>
+
+        <!-- Texto principal -->
+        <div class="hero-text">
+          <p class="hero-label"><!-- RELLENAR AQUÍ: [Tu habilidad principal, ej: Frontend Developer] --> Frontend Developer</p>
+          <!-- RELLENAR AQUÍ: [Tu nombre completo] -->
+          <h1 class="hero-name">Santiago<br /><span>Desarrollador Frontend</span></h1>
+          <!-- RELLENAR AQUÍ: [Una frase breve que te describa] -->
+          <p class="hero-bio">
+            Diseño interfaces limpias y funcionales que conectan personas con la tecnología. Apasionado por el detalle, la performance y el open-source.
+          </p>
+
+          <!-- Botones sociales -->
+          <div class="hero-buttons">
+            <!-- RELLENAR AQUÍ: [Tu URL de LinkedIn] -->
+            <a href="https://www.linkedin.com/in/santiago-murcia-rodriguez-a38201366/" target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+            </a>
+            <!-- RELLENAR AQUÍ: [Tu URL de GitHub] -->
+            <a href="https://github.com/SantiagoMurcia2628" target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Badges de estado (inspirados en la imagen de referencia) -->
+        <div class="hero-badges">
+          <span class="badge badge-success"><i class="fa-solid fa-circle-check"></i> Disponible</span>
+          <span class="badge badge-progress"><i class="fa-regular fa-circle-dot"></i> Open to work</span>
+        </div>
+
+      </div>
+
+      <!-- Intereses / chips -->
+      <div class="interests-row">
+        <span class="chip-label">Intereses</span>
+        <!-- RELLENAR AQUÍ: [Tus intereses] -->
+        <span class="chip"><i class="fa-solid fa-code"></i> Open Source</span>
+        <span class="chip"><i class="fa-solid fa-gamepad"></i> Gaming</span>
+        <span class="chip"><i class="fa-solid fa-music"></i> Música</span>
+        <span class="chip"><i class="fa-solid fa-earth-americas"></i> Viajes</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECCIÓN 2 — HABILIDADES TÉCNICAS Y BLANDAS
+    ============================================================ -->
+    <section class="skills" id="skills">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-wrapper">
+
+        <!-- Habilidades Técnicas -->
+        <div class="skills-card">
+          <h3 class="skills-card-title">
+            <i class="fa-solid fa-laptop-code"></i> Técnicas
+          </h3>
+          <div class="skills-grid">
+            <!-- RELLENAR AQUÍ: Agrega o quita habilidades según tu stack -->
+            <div class="skill-item">
+              <i class="fa-brands fa-js" style="color:#f0db4f;"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-item">
+              <i class="fa-brands fa-typescript" style="color:#f0db4f;"></i>
+              <span>TypeScript</span>
+            </div>
+            <div class="skill-item">
+              <i class="fa-brands fa-angular" style="color:#dd0031;"></i>
+              <span>Angular</span>
+            </div>
+            <div class="skill-item">
+              <i class="fa-brands fa-tailwind" style="color:#dd0031;"></i>
+              <span>Tailwind</span>
+            </div>
+            <div class="skill-item">
+              <i class="fa-brands fa-python" style="color:#3776ab;"></i>
+              <span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Herramientas -->
+        <div class="skills-card">
+          <h3 class="skills-card-title">
+            <i class="fa-solid fa-toolbox"></i> Herramientas
+          </h3>
+          <div class="skills-grid">
+            <!-- RELLENAR AQUÍ: [Tus herramientas] -->
+            <div class="skill-item">
+              <i class="fa-brands fa-git" style="color:#ccc;"></i>
+              <span>Git</span>
+            </div>
+            <div class="skill-item">
+              <i class="fa-solid fa-terminal" style="color:#8be9fd;"></i>
+              <span>Terminal</span>
+            </div>
+            <div class="skill-item">
+              <i class="fa-solid fa-database" style="color:#f1fa8c;"></i>
+              <span>SQL</span>
+            </div>
+            <div class="skill-item">
+              <i class="fa-brands fa-notion" style="color:#ff9900;"></i>
+              <span>Notion</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Habilidades Blandas -->
+        <div class="skills-card skills-card--soft">
+          <h3 class="skills-card-title">
+            <i class="fa-solid fa-people-group"></i> Blandas
+          </h3>
+          <ul class="soft-skills-list">
+            <!-- RELLENAR AQUÍ: [Tus habilidades blandas] -->
+            <li><i class="fa-solid fa-check"></i> Comunicación efectiva</li>
+            <li><i class="fa-solid fa-check"></i> Trabajo en equipo</li>
+            <li><i class="fa-solid fa-check"></i> Resolución de problemas</li>
+            <li><i class="fa-solid fa-check"></i> Adaptabilidad</li>
+            <li><i class="fa-solid fa-check"></i> Gestión del tiempo</li>
+            <li><i class="fa-solid fa-check"></i> Pensamiento crítico</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Idiomas (inspirado en la referencia) -->
+      <div class="languages-row">
+        <span class="chip-label">Idiomas</span>
+        <span class="chip">🇺🇸 Inglés (Intermedio)</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECCIÓN 3 — PROYECTOS
+    ============================================================ -->
+    <section class="projects" id="projects">
+      <h2 class="section-title">Proyectos</h2>
+
+      <div class="projects-grid">
+
+        <!-- ——— PROYECTO 1 ——— -->
+        <!-- RELLENAR AQUÍ: [Duplica esta tarjeta para cada proyecto] -->
+        <article class="project-card">
+          <div class="project-image">
+            <!-- RELLENAR AQUÍ: [Ruta a imagen del proyecto, ej: assets/proj1.png] -->
+            <img src="assets/foto restaurante.JPG" alt="Captura proyecto 1" />
+            <!-- RELLENAR AQUÍ: [Etiqueta de categoría] -->
+            <span class="project-tag">Web App</span>
+          </div>
+          <div class="project-body">
+            <!-- RELLENAR AQUÍ: [Nombre del proyecto] -->
+            <h3 class="project-title">Restaurante Asados Anita</h3>
+            <!-- RELLENAR AQUÍ: [Descripción breve] -->
+            <p class="project-desc">
+              Aplicación web que resuelve la poca visibilidad del restaurante, sistematizacion de reservas y induccion para empleados. Construida con énfasis en rendimiento y accesibilidad. Incluye autenticación, dashboard y panel de administración.
+            </p>
+            <div class="project-tech">
+              <!-- RELLENAR AQUÍ: [Tecnologías usadas] -->
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Tailwind</span>
+            </div>
+            <div class="project-links">
+              <!-- RELLENAR AQUÍ: [URL del repositorio] -->
+              <a href="https://github.com/tu-usuario/repo" target="_blank" rel="noopener" class="btn btn-ghost">
+                <i class="fa-brands fa-github"></i> Repositorio
+              </a>
+              <!-- RELLENAR AQUÍ: [URL del demo] -->
+              <a href="https://tu-demo.vercel.app" target="_blank" rel="noopener" class="btn btn-primary">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ——— PROYECTO 2 ——— -->
+        <article class="project-card">
+          <div class="project-image">
+            <img src="assets/foto logo restaurante.JPG" alt="Captura proyecto 2" />
+            <span class="project-tag">API / Backend</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">API restaurante</h3>
+            <p class="project-desc">
+              API REST para gestión de base de datos de usarios, gestion de reservas y autenticacion. con cobertura de tests al 90 %.
+            </p>
+            <div class="project-tech">
+              <span>Node.js</span>
+              <span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/tu-usuario/repo2" target="_blank" rel="noopener" class="btn btn-ghost">
+                <i class="fa-brands fa-github"></i> Repositorio
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ——— PROYECTO 3 ——— -->
+        <article class="project-card">
+          <div class="project-image">
+            <img src="assets/Avion.jpeg" alt="Captura proyecto 3" />
+            <span class="project-tag">UI / UX</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Aerolinea Web</h3>
+            <p class="project-desc">
+              Rediseño de interfaz para aerolínea ficticia replica de avianca, enfocada en mejorar experiencia de usuario y accesibilidad.
+            </p>
+            <div class="project-tech">
+              <span>Angular 18</span>
+              <span>UI Design</span>
+              <span>TypeScript</span>
+              <span>CSS Modules</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/tu-usuario/repo3" target="_blank" rel="noopener" class="btn btn-ghost">
+                <i class="fa-brands fa-github"></i> Repositorio
+              </a>
+              <a href="https://tu-demo3.vercel.app" target="_blank" rel="noopener" class="btn btn-primary">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECCIÓN 4 — EXPERIENCIA / EDUCACIÓN
+    ============================================================ -->
+    <section class="experience" id="experience">
+      <h2 class="section-title">Educación</h2>
+
+      <div class="exp-grid">
+
+        <!-- Educación -->
+        <div class="exp-col">
+          <!-- RELLENAR AQUÍ: [Duplica .edu-item para cada título] -->
+          <div class="edu-item">
+            <div class="exp-header">
+              <span class="exp-company"><!-- RELLENAR AQUÍ: [Universidad o instituto] -->Universidad de Caldas</span>
+              <!-- RELLENAR AQUÍ: [Año] -->
+              <span class="exp-period badge badge-neutral">2022 - 2026</span>
+            </div>
+            <span class="exp-role"><!-- RELLENAR AQUÍ: [Nombre del título] -->Ingeniería Informática</span>
+            <p class="edu-place"><!-- RELLENAR AQUÍ: [Ciudad, País] -->Manizales, Colombia</p>
+          </div>
+
+          <div class="edu-item">
+            <div class="exp-header">
+              <span class="exp-company">MinTIC / Universidad de Caldas (2025)</span>
+              <span class="exp-period badge badge-neutral">2025</span>
+            </div>
+            <span class="exp-role">Bootcamp de Programación Básica - 159 horas</span>
+            <p class="edu-place">Manizales, Colombia</p>
+          </div>
+
+        </div>
+
+        <!-- Experiencia -->
+        <div class="exp-col">
+
+          <!-- RELLENAR AQUÍ: [Duplica .exp-item para cada posición] -->
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">IBM - SkillsBuild</span>
+              <span class="exp-period badge badge-neutral">2025</span>
+            </div>
+            <span class="exp-role"><!-- RELLENAR AQUÍ: [Tu cargo] -->Certificado</span>
+            <span class="exp-role">Masterclass Manizales - MINTIC: Desbloquea el poder de la IA</span>
+            <p class="edu-place">Manizales, Colombia</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">Escuela Normal Superior de Caldas</span>
+              <span class="exp-period">2021</span>
+              <span class="exp-role">Bachiller Técnico con Especialidad en Pedagogía</span>
+              <p class="edu-place">Manizales, Colombia</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      
+    </section>
+
+    <!-- ============================================================
+         SECCIÓN 5 — CV / DESCARGA
+    ============================================================ -->
+    <section class="cv-section" id="cv">
+      <div class="cv-card">
+        <div class="cv-card-icon">
+          <i class="fa-solid fa-file-pdf"></i>
+        </div>
+        <div class="cv-card-text">
+          <h2>Currículum Vitae</h2>
+          <!-- RELLENAR AQUÍ: [Frase descriptiva] -->
+          <p>Descarga mi CV actualizado con mi experiencia, habilidades y proyectos destacados.</p>
+        </div>
+        <!-- RELLENAR AQUÍ: [Ruta a tu PDF, ej: assets/cv-juan.pdf] -->
+        <a href="assets/HojadeVidaSantiagoMurciaRodriguez.pdf_2026_4_16.pdf" download class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-file-arrow-down"></i> Descargar CV
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECCIÓN 6 — PORTAFOLIO LINKS
+    ============================================================ -->
+    <section class="portfolio-links-section">
+      <div class="portfolio-links-row">
+        <span class="chip-label">Portafolio en</span>
+        <!-- RELLENAR AQUÍ: [Tus perfiles online] -->
+        <a class="chip chip--link" href="https://github.com/SantiagoMurcia2628" target="_blank" rel="noopener">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a class="chip chip--link" href="https://www.linkedin.com/in/santiago-murcia-rodriguez-a38201366" target="_blank" rel="noopener">
+          <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       SECCIÓN 7 — CONTACTO / FOOTER
+  ============================================================ -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <!-- RELLENAR AQUÍ: [Tu nombre] -->
+        <span class="footer-logo">SM</span>
+        <!-- RELLENAR AQUÍ: [Tu nombre completo] -->
+        <p>Santiago Murcia Rodriguez</p>
+      </div>
+
+      <div class="footer-contact">
+        <!-- RELLENAR AQUÍ: [Tu email] -->
+        <a href="santymurcia28@email.com" class="footer-link">
+          <i class="fa-solid fa-envelope"></i> santymurcia28@email.com
+        </a>
+        <!-- RELLENAR AQUÍ: [Tu número / WhatsApp, opcional] -->
+        <a href="tel:+573207437519" class="footer-link">
+          <i class="fa-solid fa-phone"></i> +57 320 743 7519
+        </a>
+        <!-- RELLENAR AQUÍ: [Tu país] -->
+        <span class="footer-link footer-detail">
+          🇨🇴 Colombia
+        </span>
+      </div>
+
+      <div class="footer-social">
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <!-- RELLENAR AQUÍ: [Tu nombre] -->
+      <p>&copy; <span id="year"></span> Santiago Murcia Rodriguez — Hecho con <i class="fa-solid fa-heart" style="color:var(--accent-pink);"></i> y mucho café.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
